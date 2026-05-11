@@ -1,0 +1,18 @@
+[project]
+name = "chinese-text-watermark-kit"
+version = "0.1.0"
+description = "中文文本隐写与水印工具包"
+readme = "README.md"
+requires-python = ">=3.9"
+authors = [
+  { name = "林裕斌" },
+  { name = "曾科" },
+  { name = "田承金" },
+  { name = "吕善翔" }
+]
+
+[project.scripts]
+chinese_text_watermark_kit = "chinese_text_watermark_kit.cli:main"
+
+[tool.setuptools]
+package-dir = {"" = "src"}
